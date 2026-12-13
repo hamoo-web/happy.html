@@ -1,0 +1,750 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy's Gujrat — Digital Menu & WhatsApp Order | GTS Chowk</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            -webkit-tap-highlight-color: transparent;
+        }
+        h1, h2, h3, .brand-font {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        /* Hide scrollbars for horizontal category pills */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="bg-[#FFFBEB] text-[#1E1B18] min-h-screen flex flex-col selection:bg-[#F59E0B] selection:text-[#1E1B18]">
+
+    <!-- Top Demo Protection Ribbon -->
+    <div class="bg-[#1E1B18] text-[#F59E0B] text-[11px] font-extrabold tracking-widest uppercase py-1.5 px-3 text-center border-b border-amber-500/30 flex items-center justify-center gap-2">
+        <span class="w-2 h-2 rounded-full bg-[#D9232E] animate-pulse"></span>
+        <span>DEMO PREVIEW • Sample Menu for Happy's Gujrat</span>
+    </div>
+
+    <!-- Main Mobile-First App Shell -->
+    <div class="flex-1 w-full max-w-xl mx-auto bg-white shadow-2xl flex flex-col relative pb-24 border-x border-amber-200/70">
+        
+        <!-- Classic Fast-Food Diner Crimson & Golden Yellow Hero Header -->
+        <header class="bg-gradient-to-br from-[#D9232E] via-[#B91C1C] to-[#991B1B] text-white p-5 sm:p-6 rounded-b-3xl shadow-lg relative overflow-hidden">
+            <!-- Decorative Golden Ambient Glow -->
+            <div class="absolute -top-16 -right-16 w-48 h-48 rounded-full bg-[#F59E0B]/25 blur-2xl pointer-events-none"></div>
+            <div class="absolute -bottom-16 -left-16 w-40 h-40 rounded-full bg-amber-300/15 blur-2xl pointer-events-none"></div>
+
+            <div class="relative z-10">
+                <div class="flex items-start justify-between gap-3">
+                    <div>
+                        <!-- Live Status Badge -->
+                        <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-extrabold bg-[#F59E0B] text-[#1E1B18] shadow-xs mb-2.5">
+                            <span class="w-2 h-2 rounded-full bg-[#D9232E] animate-ping"></span>
+                            <span>Open Now • 1:00 PM – 1:00 AM</span>
+                        </div>
+                        <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-white leading-tight flex items-center gap-2">
+                            <span>Happy's</span>
+                            <span class="text-2xl sm:text-3xl" aria-hidden="true">🍔</span>
+                        </h1>
+                        <p class="text-xs sm:text-sm text-amber-100 mt-1 font-semibold flex items-center gap-1.5">
+                            <!-- Map Pin SVG -->
+                            <svg class="w-4 h-4 text-[#F59E0B] shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6-5.686-6-10a6 6 0 1 1 12 0c0 4.314-6 10-6 10z"/>
+                                <circle cx="12" cy="11" r="2.2"/>
+                            </svg>
+                            <span>Shah Hussain Rd, Near GTS Chowk, Gujrat</span>
+                        </p>
+                    </div>
+
+                    <!-- One-Tap Direct Phone Call Link -->
+                    <a href="tel:+92533531000" class="shrink-0 bg-[#F59E0B] hover:bg-amber-400 text-[#1E1B18] px-3 py-2.5 rounded-2xl shadow-md flex flex-col items-center justify-center transition transform active:scale-95" title="Call Happy's Gujrat">
+                        <!-- Phone SVG -->
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.3" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+                        </svg>
+                        <span class="text-[10px] font-extrabold mt-1 tracking-tight">(053) 3531000</span>
+                    </a>
+                </div>
+
+                <!-- Diner Highlights Strip -->
+                <div class="mt-4 pt-3 border-t border-white/15 flex items-center justify-between gap-2 text-xs">
+                    <span class="text-amber-50 font-medium truncate">
+                        Near Bank Alfalah GTS Chowk • Gujrat's Classic Spot
+                    </span>
+                    <span class="shrink-0 font-extrabold px-2.5 py-1 rounded-lg bg-black/25 text-[#FDE68A] border border-amber-400/30">
+                        Fast WhatsApp Order
+                    </span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Sticky Search & Horizontal Category Filter Bar -->
+        <div class="sticky top-0 z-30 bg-white/95 backdrop-blur-md border-b border-amber-100 pt-3.5 pb-2.5 px-4">
+            <!-- Live Search Input -->
+            <div class="relative mb-3">
+                <svg class="w-4 h-4 text-stone-400 absolute left-3.5 top-1/2 -translate-y-1/2" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                    <circle cx="11" cy="11" r="8"/>
+                    <path stroke-linecap="round" d="m21 21-4.35-4.35"/>
+                </svg>
+                <input 
+                    type="text" 
+                    id="searchInput" 
+                    oninput="handleSearch(this.value)"
+                    placeholder="Search Burgers, Broast, Shawarma, Shakes..." 
+                    class="w-full pl-10 pr-9 py-2.5 rounded-xl text-sm font-medium bg-[#FFFBEB]/70 border border-amber-200 text-[#1E1B18] placeholder-stone-400 outline-none focus:border-[#D9232E] focus:bg-white focus:ring-2 focus:ring-[#D9232E]/15 transition"
+                >
+                <button id="clearSearchBtn" onclick="clearSearch()" aria-label="Clear search" class="hidden absolute right-3 top-1/2 -translate-y-1/2 text-stone-400 hover:text-[#1E1B18] p-1">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" d="M18 6 6 18M6 6l12 12"/>
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Horizontal Scrollable Category Filter Tabs -->
+            <div id="categoryTabs" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-0.5">
+                <!-- Populated dynamically via JS -->
+            </div>
+        </div>
+
+        <!-- Menu Items List -->
+        <main class="px-4 pt-4 flex-1 bg-gradient-to-b from-[#FFFBEB]/40 to-white">
+            <div class="flex items-center justify-between mb-3">
+                <h2 id="activeCategoryTitle" class="text-base font-extrabold text-[#1E1B18]">All Menu Items</h2>
+                <span id="itemCountBadge" class="text-xs font-extrabold text-[#D9232E] bg-red-100/80 px-2.5 py-0.5 rounded-full">0 items</span>
+            </div>
+
+            <!-- Menu Cards Container -->
+            <div id="menuGrid" class="space-y-3">
+                <!-- Injected dynamically via JS -->
+            </div>
+
+            <!-- Empty Search Fallback State -->
+            <div id="emptyState" class="hidden py-14 text-center">
+                <div class="w-12 h-12 rounded-2xl mx-auto mb-3 flex items-center justify-center bg-amber-100 text-[#D9232E] text-2xl">
+                    🍟
+                </div>
+                <p class="font-bold text-sm text-[#1E1B18]">No menu items matched your search</p>
+                <p class="text-xs text-stone-500 mt-1">Try searching another burger, deal, or reset filters.</p>
+                <button onclick="clearSearch()" class="mt-3.5 px-4 py-2.5 rounded-xl text-xs font-extrabold bg-[#D9232E] text-white hover:bg-[#B91C1C] transition">
+                    Show Full Menu
+                </button>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer class="px-4 py-6 mt-4 text-center text-xs text-stone-500 border-t border-amber-100 bg-[#FFFBEB]/50">
+            <p class="font-bold text-[#1E1B18]">Happy's • Shah Hussain Rd, Near Bank Alfalah GTS Chowk, Gujrat</p>
+            <p class="mt-1">Open Daily 1:00 PM – 1:00 AM • Landline: (053) 3531000</p>
+        </footer>
+    </div>
+
+    <!-- Floating Bottom Cart Bar -->
+    <div id="stickyCartBar" class="fixed bottom-0 inset-x-0 z-40 p-3 pointer-events-none transition-transform duration-300 translate-y-full">
+        <div class="max-w-xl mx-auto pointer-events-auto">
+            <button onclick="openCartDrawer()" class="w-full py-3.5 px-4 rounded-2xl bg-gradient-to-r from-[#D9232E] to-[#B91C1C] text-white border border-[#F59E0B]/50 shadow-xl shadow-red-950/25 flex items-center justify-between font-bold text-sm transition transform active:scale-[0.99]">
+                <div class="flex items-center gap-2.5">
+                    <span id="cartBadgeCount" class="w-7 h-7 rounded-xl flex items-center justify-center text-xs font-extrabold bg-[#F59E0B] text-[#1E1B18]">
+                        0
+                    </span>
+                    <span class="font-extrabold">View Order Cart</span>
+                </div>
+                <div class="flex items-center gap-2">
+                    <span id="cartBarTotal" class="text-base font-extrabold text-[#FDE68A]">Rs. 0</span>
+                    <svg class="w-4 h-4 text-[#FDE68A]" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="m18 15-6-6-6 6"/>
+                    </svg>
+                </div>
+            </button>
+        </div>
+    </div>
+
+    <!-- Slide-Up Checkout Drawer Backdrop -->
+    <div id="cartDrawerBackdrop" onclick="closeCartDrawer()" class="fixed inset-0 bg-[#1E1B18]/65 backdrop-blur-xs z-50 hidden opacity-0 transition-opacity duration-200"></div>
+
+    <!-- Slide-Up Checkout Drawer -->
+    <div id="cartDrawer" class="fixed bottom-0 inset-x-0 z-50 max-w-xl mx-auto bg-white text-[#1E1B18] rounded-t-3xl shadow-2xl transform translate-y-full transition-transform duration-300 max-h-[90vh] flex flex-col border-t border-amber-200">
+        <!-- Drawer Header -->
+        <div class="p-4 border-b border-amber-100 flex items-center justify-between shrink-0 bg-[#FFFBEB]/70 rounded-t-3xl">
+            <div class="flex items-center gap-2.5">
+                <div class="w-9 h-9 rounded-xl bg-[#D9232E] text-white flex items-center justify-center shadow-xs">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/>
+                        <path stroke-linecap="round" d="M3 6h18"/>
+                        <path stroke-linecap="round" d="M16 10a4 4 0 0 1-8 0"/>
+                    </svg>
+                </div>
+                <div>
+                    <h3 class="font-extrabold text-base leading-tight">Your Order</h3>
+                    <p class="text-[11px] text-stone-500">Happy's • GTS Chowk, Gujrat</p>
+                </div>
+            </div>
+            <div class="flex items-center gap-2">
+                <button onclick="clearCart()" class="text-xs font-bold px-2.5 py-1.5 rounded-xl bg-red-50 text-[#D9232E] hover:bg-red-100 transition">
+                    Clear All
+                </button>
+                <button onclick="closeCartDrawer()" aria-label="Close cart" class="p-2 rounded-xl bg-stone-100 hover:bg-stone-200 text-stone-700 transition">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" d="M18 6 6 18M6 6l12 12"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Scrollable Drawer Body -->
+        <div class="p-4 overflow-y-auto space-y-4 flex-1">
+            <!-- Selected Items List -->
+            <div id="cartItemsContainer" class="space-y-2.5">
+                <!-- Populated dynamically -->
+            </div>
+
+            <!-- Order Type Toggle: Home Delivery vs Dine-In / Takeaway -->
+            <div class="pt-1">
+                <label class="block text-xs font-extrabold uppercase tracking-wider text-stone-500 mb-2">Order Type</label>
+                <div class="grid grid-cols-2 gap-2 p-1 rounded-xl bg-[#FFFBEB] border border-amber-200/80">
+                    <button type="button" onclick="setOrderType('Home Delivery')" id="typeDeliveryBtn" class="py-2.5 rounded-lg text-xs font-extrabold transition flex items-center justify-center gap-1.5 bg-[#D9232E] text-white shadow-xs">
+                        <span>🛵</span> Home Delivery
+                    </button>
+                    <button type="button" onclick="setOrderType('Dine-In / Takeaway')" id="typePickupBtn" class="py-2.5 rounded-lg text-xs font-bold text-stone-700 hover:text-[#1E1B18] transition flex items-center justify-center gap-1.5">
+                        <span>🍽️</span> Dine-In / Takeaway
+                    </button>
+                </div>
+            </div>
+
+            <!-- Optional Customer Name / Address / Notes Form -->
+            <div class="space-y-3 pt-1">
+                <div>
+                    <label class="block text-xs font-bold text-stone-700 mb-1">Your Name (Optional)</label>
+                    <input type="text" id="customerName" placeholder="e.g. Bilal Hassan" class="w-full px-3.5 py-2.5 rounded-xl text-sm bg-white border border-amber-200 outline-none focus:border-[#D9232E] transition">
+                </div>
+                <div>
+                    <label id="addressLabel" class="block text-xs font-bold text-stone-700 mb-1">Delivery Address in Gujrat (Optional)</label>
+                    <input type="text" id="customerAddress" placeholder="GTS Chowk, Shadman Colony, Bhimber Rd, or Landmark" class="w-full px-3.5 py-2.5 rounded-xl text-sm bg-white border border-amber-200 outline-none focus:border-[#D9232E] transition">
+                </div>
+                <div>
+                    <label class="block text-xs font-bold text-stone-700 mb-1">Special Instructions (Optional)</label>
+                    <input type="text" id="orderNotes" placeholder="e.g. Extra garlic sauce, spicy, call on arrival" class="w-full px-3.5 py-2.5 rounded-xl text-sm bg-white border border-amber-200 outline-none focus:border-[#D9232E] transition">
+                </div>
+            </div>
+        </div>
+
+        <!-- Drawer Footer: Itemized PKR Total & Order on WhatsApp Button -->
+        <div class="p-4 border-t border-amber-100 bg-[#FFFBEB]/70 shrink-0 space-y-3">
+            <div class="flex items-center justify-between">
+                <span class="text-sm font-semibold text-stone-600">Total Payable (PKR)</span>
+                <span id="drawerTotalAmount" class="text-xl font-extrabold text-[#D9232E]">Rs. 0</span>
+            </div>
+            <button onclick="sendWhatsAppOrder()" class="w-full py-3.5 px-4 rounded-2xl bg-[#25D366] hover:bg-[#20bd5a] text-white font-extrabold text-sm shadow-lg shadow-emerald-600/25 flex items-center justify-center gap-2 transition transform active:scale-[0.99]">
+                <!-- WhatsApp Icon SVG -->
+                <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
+                    <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+                </svg>
+                <span>Order on WhatsApp</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- Happy's Gujrat Menu & WhatsApp Checkout Logic -->
+    <script>
+        /**
+         * Complete diner configuration and realistic Pakistani fast-food menu for Happy's Gujrat
+         */
+        const DINER = {
+            name: "Happy's",
+            location: "Shah Hussain Rd, Near GTS Chowk, Gujrat",
+            phoneDisplay: "(053) 3531000",
+            // Placeholder WhatsApp route for live demo testing
+            whatsappNumber: "923000000000",
+            categories: [
+                "All",
+                "Signature Burgers",
+                "Crispy Broast & Chicken",
+                "Shawarma & Wraps",
+                "Family Deals",
+                "Fries & Shakes"
+            ],
+            menu: [
+                // Signature Burgers
+                {
+                    id: "sb1",
+                    name: "Happy's GTS Special Double Zinger",
+                    category: "Signature Burgers",
+                    price: 640,
+                    badge: "GTS Special",
+                    emoji: "🍔",
+                    desc: "Two extra-crunchy spicy chicken fillets stacked with cheddar cheese, jalapenos, iceberg & signature diner sauce."
+                },
+                {
+                    id: "sb2",
+                    name: "Classic Crispy Zinger Burger",
+                    category: "Signature Burgers",
+                    price: 460,
+                    badge: "Bestseller",
+                    emoji: "🍔",
+                    desc: "Golden-fried crispy chicken thigh fillet layered with creamy garlic mayo and crisp lettuce in a toasted sesame bun."
+                },
+                {
+                    id: "sb3",
+                    name: "Smoky Grilled Beef & Cheese Burger",
+                    category: "Signature Burgers",
+                    price: 580,
+                    badge: "",
+                    emoji: "🥩",
+                    desc: "Juicy flame-grilled beef patty topped with melted cheese slice, caramelized onions, pickles & smoky BBQ glaze."
+                },
+                {
+                    id: "sb4",
+                    name: "Classic Chicken Petty Burger",
+                    category: "Signature Burgers",
+                    price: 360,
+                    badge: "",
+                    emoji: "🍔",
+                    desc: "Gujrat's timeless favorite—tender spiced chicken patty with house coleslaw, ketchup & creamy mayo."
+                },
+
+                // Crispy Broast & Chicken
+                {
+                    id: "cb1",
+                    name: "Happy's Crispy Quarter Broast",
+                    category: "Crispy Broast & Chicken",
+                    price: 550,
+                    badge: "Crispy",
+                    emoji: "🍗",
+                    desc: "Pressure-fried golden crispy chicken quarter served hot with seasoned fries, bun, and signature garlic dip."
+                },
+                {
+                    id: "cb2",
+                    name: "Crispy Half Broast (2 Pcs)",
+                    category: "Crispy Broast & Chicken",
+                    price: 1050,
+                    badge: "Bestseller",
+                    emoji: "🍗",
+                    desc: "Two large pieces of juicy, crunchy spiced broast chicken paired with crispy fries, 2 buns & double garlic sauce."
+                },
+                {
+                    id: "cb3",
+                    name: "Hot & Crispy Chicken Wings (8 Pcs)",
+                    category: "Crispy Broast & Chicken",
+                    price: 490,
+                    badge: "Hot & Spicy",
+                    emoji: "🔥",
+                    desc: "Crunchy marinated chicken wings fried to golden perfection and served with tangy chili-garlic dip."
+                },
+
+                // Shawarma & Wraps
+                {
+                    id: "sw1",
+                    name: "Happy's Special Zinger Shawarma",
+                    category: "Shawarma & Wraps",
+                    price: 390,
+                    badge: "Bestseller",
+                    emoji: "🌯",
+                    desc: "Soft warm pita bread stuffed with crunchy zinger strips, pickled cucumbers, fries & house garlic-tahini sauce."
+                },
+                {
+                    id: "sw2",
+                    name: "Crispy Chicken Cheese Paratha Roll",
+                    category: "Shawarma & Wraps",
+                    price: 420,
+                    badge: "GTS Special",
+                    emoji: "🌮",
+                    desc: "Flaky golden paratha rolled with crispy chicken chunks, melted mozzarella cheese & spicy imli-mayo."
+                },
+                {
+                    id: "sw3",
+                    name: "Open Platter Chicken Shawarma",
+                    category: "Shawarma & Wraps",
+                    price: 540,
+                    badge: "",
+                    emoji: "🥙",
+                    desc: "Generous platter of spiced grilled chicken, 2 toasted pitas, fries, fresh salad & creamy garlic dips."
+                },
+
+                // Family Deals
+                {
+                    id: "fd1",
+                    name: "GTS Chowk Family Feast (Serves 4)",
+                    category: "Family Deals",
+                    price: 2150,
+                    badge: "GTS Special",
+                    emoji: "🎉",
+                    desc: "4 Crispy Zinger Burgers + 4 Pcs Crispy Broast Chicken + 2 Large Masala Fries + 1.5 Liter Cold Drink."
+                },
+                {
+                    id: "fd2",
+                    name: "Happy's Duo Burger & Broast Combo",
+                    category: "Family Deals",
+                    price: 1190,
+                    badge: "Value Deal",
+                    emoji: "🍟",
+                    desc: "2 Classic Zinger Burgers + 2 Pcs Crispy Chicken + 1 Regular Fries + 2 Regular Cold Drinks."
+                },
+                {
+                    id: "fd3",
+                    name: "Student Hunger Buster Deal",
+                    category: "Family Deals",
+                    price: 690,
+                    badge: "Popular",
+                    emoji: "⚡",
+                    desc: "1 Classic Zinger Burger + 1 Chicken Shawarma + Regular Fries + 345ml Cold Drink."
+                },
+
+                // Fries & Shakes
+                {
+                    id: "fs1",
+                    name: "Loaded Cheese & Jalapeno Fries",
+                    category: "Fries & Shakes",
+                    price: 450,
+                    badge: "Crispy",
+                    emoji: "🍟",
+                    desc: "Crispy golden fries smothered in warm cheddar cheese sauce, spicy jalapenos, chicken bits & garlic mayo."
+                },
+                {
+                    id: "fs2",
+                    name: "Classic Masala French Fries (Large)",
+                    category: "Fries & Shakes",
+                    price: 280,
+                    badge: "",
+                    emoji: "🍟",
+                    desc: "Freshly fried crispy potato fries dusted with Happy's special chatpata masala."
+                },
+                {
+                    id: "fs3",
+                    name: "Thick Belgian Chocolate & Oreo Shake",
+                    category: "Fries & Shakes",
+                    price: 440,
+                    badge: "Bestseller",
+                    emoji: "🥤",
+                    desc: "Rich vanilla ice cream blended with crushed Oreo cookies, chocolate fudge & topped with whipped cream."
+                },
+                {
+                    id: "fs4",
+                    name: "Fresh Mint Margarita Chiller",
+                    category: "Fries & Shakes",
+                    price: 260,
+                    badge: "",
+                    emoji: "🍹",
+                    desc: "Ice-cold crushed lemon & fresh garden mint refresher—perfect alongside spicy burgers and broast."
+                }
+            ]
+        };
+
+        // Application State
+        let activeCategory = "All";
+        let searchQuery = "";
+        let orderType = "Home Delivery";
+        let cart = {}; // { itemId: quantity }
+
+        window.addEventListener("DOMContentLoaded", () => {
+            renderCategories();
+            renderMenu();
+        });
+
+        /**
+         * Renders horizontal scrollable category filter pills
+         */
+        function renderCategories() {
+            const container = document.getElementById("categoryTabs");
+            container.innerHTML = DINER.categories.map(cat => {
+                const isActive = cat === activeCategory;
+                const styles = isActive
+                    ? "bg-[#D9232E] text-white shadow-sm"
+                    : "bg-[#FFFBEB] text-[#1E1B18] border border-amber-200 hover:bg-amber-100/70";
+                return `
+                    <button 
+                        onclick="selectCategory('${cat.replace(/'/g, "\\'")}')" 
+                        class="shrink-0 px-3.5 py-2 rounded-xl text-xs font-extrabold transition ${styles}">
+                        ${cat}
+                    </button>
+                `;
+            }).join("");
+        }
+
+        function selectCategory(category) {
+            activeCategory = category;
+            renderCategories();
+            renderMenu();
+        }
+
+        /**
+         * Real-time search handler
+         */
+        function handleSearch(value) {
+            searchQuery = value.trim().toLowerCase();
+            const clearBtn = document.getElementById("clearSearchBtn");
+            if (searchQuery.length > 0) {
+                clearBtn.classList.remove("hidden");
+            } else {
+                clearBtn.classList.add("hidden");
+            }
+            renderMenu();
+        }
+
+        function clearSearch() {
+            searchQuery = "";
+            activeCategory = "All";
+            document.getElementById("searchInput").value = "";
+            document.getElementById("clearSearchBtn").classList.add("hidden");
+            renderCategories();
+            renderMenu();
+        }
+
+        /**
+         * Renders filtered fast-food menu cards with interactive +/- quantity controls
+         */
+        function renderMenu() {
+            const grid = document.getElementById("menuGrid");
+            const emptyState = document.getElementById("emptyState");
+
+            const filtered = DINER.menu.filter(item => {
+                const matchesCategory = activeCategory === "All" || item.category === activeCategory;
+                const matchesSearch = !searchQuery ||
+                    item.name.toLowerCase().includes(searchQuery) ||
+                    item.desc.toLowerCase().includes(searchQuery) ||
+                    item.category.toLowerCase().includes(searchQuery);
+                return matchesCategory && matchesSearch;
+            });
+
+            document.getElementById("activeCategoryTitle").textContent =
+                searchQuery ? "Search Results" : (activeCategory === "All" ? "All Menu Items" : activeCategory);
+            document.getElementById("itemCountBadge").textContent = `${filtered.length} ${filtered.length === 1 ? "item" : "items"}`;
+
+            if (filtered.length === 0) {
+                grid.innerHTML = "";
+                emptyState.classList.remove("hidden");
+                return;
+            }
+
+            emptyState.classList.add("hidden");
+
+            grid.innerHTML = filtered.map(item => {
+                const qty = cart[item.id] || 0;
+                const badgeHtml = item.badge
+                    ? `<span class="inline-block text-[10px] font-extrabold uppercase tracking-wider px-2 py-0.5 rounded-md bg-[#F59E0B]/20 text-[#92400E] border border-[#F59E0B]/40 mb-1">${item.badge}</span>`
+                    : "";
+
+                const controlsHtml = qty === 0
+                    ? `<button onclick="updateQty('${item.id}', 1)" class="px-3.5 py-2 rounded-xl text-xs font-extrabold bg-[#D9232E] text-white hover:bg-[#B91C1C] flex items-center gap-1 shadow-xs transition transform active:scale-95">
+                            <span class="text-sm leading-none">+</span> Add
+                       </button>`
+                    : `<div class="flex items-center gap-2 rounded-xl p-1 bg-[#FFFBEB] border border-amber-300">
+                            <button onclick="updateQty('${item.id}', -1)" aria-label="Decrease quantity" class="w-7 h-7 rounded-lg bg-white text-[#1E1B18] hover:bg-amber-100 flex items-center justify-center font-extrabold shadow-2xs transition">
+                                −
+                            </button>
+                            <span class="text-xs font-extrabold text-[#1E1B18] min-w-[18px] text-center">${qty}</span>
+                            <button onclick="updateQty('${item.id}', 1)" aria-label="Increase quantity" class="w-7 h-7 rounded-lg bg-[#D9232E] text-white hover:bg-[#B91C1C] flex items-center justify-center font-extrabold shadow-2xs transition">
+                                +
+                            </button>
+                       </div>`;
+
+                return `
+                    <div class="p-3.5 sm:p-4 rounded-2xl bg-white border border-amber-200/80 shadow-xs hover:border-[#F59E0B] flex items-center justify-between gap-3 transition">
+                        <!-- Emoji Thumbnail -->
+                        <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-[#FFFBEB] to-amber-100 border border-amber-200 flex items-center justify-center text-2xl shrink-0 select-none" aria-hidden="true">
+                            ${item.emoji}
+                        </div>
+
+                        <!-- Item Details -->
+                        <div class="flex-1 min-w-0">
+                            ${badgeHtml}
+                            <h3 class="font-extrabold text-sm sm:text-base text-[#1E1B18] leading-snug">${item.name}</h3>
+                            <p class="text-xs text-stone-500 mt-1 leading-relaxed">${item.desc}</p>
+                            <div class="mt-2 font-extrabold text-sm text-[#D9232E]">
+                                Rs. ${item.price.toLocaleString()}
+                            </div>
+                        </div>
+
+                        <!-- Quantity Controls -->
+                        <div class="shrink-0">
+                            ${controlsHtml}
+                        </div>
+                    </div>
+                `;
+            }).join("");
+        }
+
+        /**
+         * Updates item quantity in cart and refreshes UI
+         */
+        function updateQty(itemId, delta) {
+            const nextQty = (cart[itemId] || 0) + delta;
+            if (nextQty <= 0) {
+                delete cart[itemId];
+            } else {
+                cart[itemId] = nextQty;
+            }
+            renderMenu();
+            updateCartSummary();
+            if (!document.getElementById("cartDrawer").classList.contains("translate-y-full")) {
+                renderDrawerItems();
+            }
+        }
+
+        function clearCart() {
+            cart = {};
+            renderMenu();
+            updateCartSummary();
+            closeCartDrawer();
+        }
+
+        /**
+         * Updates floating bottom cart summary bar and modal bill total
+         */
+        function updateCartSummary() {
+            let totalCount = 0;
+            let totalAmount = 0;
+
+            Object.entries(cart).forEach(([id, qty]) => {
+                const item = DINER.menu.find(m => m.id === id);
+                if (item) {
+                    totalCount += qty;
+                    totalAmount += item.price * qty;
+                }
+            });
+
+            document.getElementById("cartBadgeCount").textContent = totalCount;
+            document.getElementById("cartBarTotal").textContent = `Rs. ${totalAmount.toLocaleString()}`;
+            document.getElementById("drawerTotalAmount").textContent = `Rs. ${totalAmount.toLocaleString()}`;
+
+            const stickyBar = document.getElementById("stickyCartBar");
+            if (totalCount > 0) {
+                stickyBar.classList.remove("translate-y-full");
+            } else {
+                stickyBar.classList.add("translate-y-full");
+            }
+        }
+
+        /**
+         * Slide-up checkout drawer controls
+         */
+        function openCartDrawer() {
+            renderDrawerItems();
+            const backdrop = document.getElementById("cartDrawerBackdrop");
+            const drawer = document.getElementById("cartDrawer");
+            backdrop.classList.remove("hidden");
+            requestAnimationFrame(() => {
+                backdrop.classList.remove("opacity-0");
+                drawer.classList.remove("translate-y-full");
+            });
+        }
+
+        function closeCartDrawer() {
+            const backdrop = document.getElementById("cartDrawerBackdrop");
+            const drawer = document.getElementById("cartDrawer");
+            backdrop.classList.add("opacity-0");
+            drawer.classList.add("translate-y-full");
+            setTimeout(() => {
+                backdrop.classList.add("hidden");
+            }, 250);
+        }
+
+        function renderDrawerItems() {
+            const container = document.getElementById("cartItemsContainer");
+            const entries = Object.entries(cart);
+
+            if (entries.length === 0) {
+                closeCartDrawer();
+                return;
+            }
+
+            container.innerHTML = entries.map(([id, qty]) => {
+                const item = DINER.menu.find(m => m.id === id);
+                if (!item) return "";
+                const lineTotal = item.price * qty;
+                return `
+                    <div class="p-3 rounded-2xl bg-[#FFFBEB]/70 border border-amber-200 flex items-center justify-between gap-2.5">
+                        <div class="min-w-0 flex-1">
+                            <p class="text-xs sm:text-sm font-bold text-[#1E1B18] truncate">${item.name}</p>
+                            <p class="text-xs text-stone-500 mt-0.5">Rs. ${item.price.toLocaleString()} × ${qty} = <span class="font-extrabold text-[#D9232E]">Rs. ${lineTotal.toLocaleString()}</span></p>
+                        </div>
+                        <div class="flex items-center gap-1.5 shrink-0">
+                            <button onclick="updateQty('${item.id}', -1)" class="w-7 h-7 rounded-lg bg-white border border-amber-200 hover:bg-amber-100 text-[#1E1B18] flex items-center justify-center font-extrabold transition">
+                                −
+                            </button>
+                            <span class="text-xs font-extrabold w-5 text-center">${qty}</span>
+                            <button onclick="updateQty('${item.id}', 1)" class="w-7 h-7 rounded-lg bg-[#D9232E] text-white hover:bg-[#B91C1C] flex items-center justify-center font-extrabold transition">
+                                +
+                            </button>
+                        </div>
+                    </div>
+                `;
+            }).join("");
+        }
+
+        /**
+         * Toggles between Home Delivery and Dine-In / Takeaway
+         */
+        function setOrderType(type) {
+            orderType = type;
+            const deliveryBtn = document.getElementById("typeDeliveryBtn");
+            const pickupBtn = document.getElementById("typePickupBtn");
+            const addressLabel = document.getElementById("addressLabel");
+            const addressInput = document.getElementById("customerAddress");
+
+            if (type === "Home Delivery") {
+                deliveryBtn.className = "py-2.5 rounded-lg text-xs font-extrabold transition flex items-center justify-center gap-1.5 bg-[#D9232E] text-white shadow-xs";
+                pickupBtn.className = "py-2.5 rounded-lg text-xs font-bold text-stone-700 hover:text-[#1E1B18] transition flex items-center justify-center gap-1.5";
+                addressLabel.textContent = "Delivery Address in Gujrat (Optional)";
+                addressInput.placeholder = "GTS Chowk, Shadman Colony, Bhimber Rd, or Landmark";
+            } else {
+                pickupBtn.className = "py-2.5 rounded-lg text-xs font-extrabold transition flex items-center justify-center gap-1.5 bg-[#D9232E] text-white shadow-xs";
+                deliveryBtn.className = "py-2.5 rounded-lg text-xs font-bold text-stone-700 hover:text-[#1E1B18] transition flex items-center justify-center gap-1.5";
+                addressLabel.textContent = "Table Number or Takeaway Time (Optional)";
+                addressInput.placeholder = "e.g. Family Hall Table #4 or Takeaway in 20 mins";
+            }
+        }
+
+        /**
+         * Formats itemized PKR bill marked as [DEMO TEST ORDER - Happy's Gujrat] and opens WhatsApp
+         */
+        function sendWhatsAppOrder() {
+            const name = document.getElementById("customerName").value.trim();
+            const address = document.getElementById("customerAddress").value.trim();
+            const notes = document.getElementById("orderNotes").value.trim();
+
+            let orderLines = [];
+            let grandTotal = 0;
+
+            Object.entries(cart).forEach(([id, qty], index) => {
+                const item = DINER.menu.find(m => m.id === id);
+                if (item) {
+                    const subtotal = item.price * qty;
+                    grandTotal += subtotal;
+                    orderLines.push(`${index + 1}. ${item.name} x${qty} — Rs. ${subtotal.toLocaleString()}`);
+                }
+            });
+
+            if (orderLines.length === 0) return;
+
+            const messageText = [
+                `*[DEMO TEST ORDER - Happy's Gujrat]*`,
+                `Assalam-o-Alaikum! Testing the new mobile digital menu for Happy's (GTS Chowk, Gujrat):`,
+                ``,
+                `*Order Type:* ${orderType}`,
+                name ? `*Customer Name:* ${name}` : null,
+                address ? `*${orderType === "Home Delivery" ? "Delivery Address" : "Table / Takeaway"}:* ${address}` : null,
+                notes ? `*Instructions:* ${notes}` : null,
+                ``,
+                `*Itemized Order:*`,
+                ...orderLines,
+                ``,
+                `*Total Amount: Rs. ${grandTotal.toLocaleString()}*`,
+                `_(Sample Menu Preview — Shah Hussain Rd, Near GTS Chowk, Gujrat)_`
+            ].filter(Boolean).join("\n");
+
+            const whatsappUrl = `https://wa.me/${DINER.whatsappNumber}?text=${encodeURIComponent(messageText)}`;
+            window.open(whatsappUrl, "_blank", "noopener,noreferrer");
+        }
+    </script>
+</body>
+</html>
